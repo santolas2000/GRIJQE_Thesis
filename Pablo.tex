@@ -16,7 +16,7 @@ At \gls{HERA}, electrons (or positrons) and protons were accelerated to collide 
 
 The contributions from these many experiments have permitted the quantitative assessment of the proton's parton content via the measurement of its \glspl{PDF}. These translate the abundance, inside the proton, of a given parton species carrying a certain fraction of its momentum (in a frame of reference where the proton's momentum is large). A species $q$'s \gls{PDF}, $q(x)$, is defined such that the number of $q$ partons carrying a fraction of the proton's momentum between $x$ and $x + \Delta x$, in a frame where the proton's momentum is much greater than its mass, is given by $q(x)\Delta x$. These functions actually also depend on the energy scale of the process used to probe the proton, $Q^2$, since a greater exchange of energy allows probing finer features of the proton, increasing its \glspl{PDF} at small $x$, for example. \cite{Thomson8:2013}
 
-Fig. \ref{fig:PDFs} shows a recent result for the proton's \glspl{PDF}. For $0.1 \lesssim x < 1$, the ``valence" quarks $u$ ($\mathbf{u}_V$) and $d$  ($\mathbf{d}_V$) dominate, and in the relative proportion expected from the static quark model, $uud$. However, for $x \lesssim 0.02$, they are overtaken by a ``sea" of quarks and antiquarks. These may be thought of as $q\overline{q}$ pairs arising from interactions between the valence quarks. Therefore, any ``sea'' flavor's \gls{PDF} is identical to its antiquark's \gls{PDF}. The ``sea'' includes new flavors ($s$, $c$ and $b$) and $u$ and $d$ quarks which are as abundant as the $\overline{u}$ and $\overline{d}$ antiquarks; to distinguish them from their valence counterparts, their \glspl{PDF} are written $\mathbf{\overline{u}}$ and $\overline{\mathbf{d}}$. For small $x$, however, the most abundant parton is, by far, the gluon ($\mathbf{g}$).
+Figure \ref{fig:PDFs} shows a recent result for the proton's \glspl{PDF}. For $0.1 \lesssim x < 1$, the ``valence" quarks $u$ ($\mathbf{u}_V$) and $d$  ($\mathbf{d}_V$) dominate, and in the relative proportion expected from the static quark model, $uud$. However, for $x \lesssim 0.02$, they are overtaken by a ``sea" of quarks and antiquarks. These may be thought of as $q\overline{q}$ pairs arising either from interactions between the valence quarks or from the \gls{QCD} vacuum. Therefore, any ``sea'' flavor's \gls{PDF} is identical to its antiquark's \gls{PDF}. The ``sea'' includes new flavors ($s$, $c$ and $b$) and $u$ and $d$ quarks which are as abundant as the $\overline{u}$ and $\overline{d}$ antiquarks; to distinguish them from their valence counterparts, their \glspl{PDF} are written $\mathbf{\overline{u}}$ and $\overline{\mathbf{d}}$. For small $x$, however, the most abundant parton is, by far, the gluon ($\mathbf{g}$).
 
 \begin{figure}[h]
     \centering
@@ -38,7 +38,7 @@ The splitting function of non-Abelian gauge bosons such as the gluon is a well k
 \begin{equation}
 	\diff P \propto \frac{\alpha_S}{\pi^2} \frac{\diff^2 \mathbf{k}_\perp}{|\mathbf{k}_\perp|^2} \frac{\diff x}{x}
 \end{equation}
-The probability then contains colinear ($|\mathbf{k}|_\perp \to 0$) and soft ($x \to 0$) logarithmic singularities. The singularity as $x \to 0$ suggests a picture of abundance of small-$x$ gluons within all hadrons, which grows uncapped as partons emit small-$x$ gluons, which themselves emit smaller-$x$ gluons or produce quark-antiquark pairs which also serve as gluon emitters. However, gluon densities may not explode as $x \to 0$, otherwise, unitarity would be violated. \cite{Albacete_2014}
+The probability contains colinear ($|\mathbf{k}|_\perp \to 0$) and soft ($x \to 0$) logarithmic singularities. The singularity as $x \to 0$ suggests a picture of abundance of small-$x$ gluons within all hadrons, which grows uncapped as partons emit small-$x$ gluons, which themselves emit smaller-$x$ gluons or produce quark-antiquark pairs which also serve as gluon emitters. However, gluon densities may not explode as $x \to 0$, otherwise, unitarity would be violated. \cite{Albacete_2014}
 
 Below a certain value of $x$, non-linear dynamics not considered so far should take over and tame the divergence, \textit{saturating} the low-$x$ gluon density in the hadron. The onset of saturation is controlled by the saturation scale, $Q_s(x)$, a transverse momentum scale below which non-linear effects become relevant. \cite{Albacete_2014}
 
@@ -76,11 +76,11 @@ The \gls{DGLAP} differential equation describes how \glspl{PDF} should evolve wi
 
 The \gls{BFKL} differential equations, on the other hand, describe how gluon density in momentum space, $\phi$, should evolve with $x$ at fixed $\mu$. It is a linear equation, and predicts
 %an exponential growth of the gluon density with rapidity, Y = ln(1/x); equivalently, it predicts
-a divergence of the gluon density as $x \to 0$; more specifically, it predicts an exponential growth of $\phi$ with rapidity, $y \equiv \ln(1/x)$. The equations do not contain any terms reflecting interference between gluon emitters, as they assume the hadron to be a dilute parton system. However, making the probability of emission of a new gluon dependent on the present gluon density by adding non-linear terms to the equations allows for saturation to be reached when gluon generation and gluon recombination balance out. The saturation scale $Q_s$ thus arises as the transverse momentum scale below which the new non-linear terms become comparable in magnitude to the old linear terms, leading to saturation. \cite{Albacete_2014}
+a divergence of the gluon density as $x \to 0$; more specifically, it predicts an exponential growth of $\phi$ with rapidity, $y \equiv \ln(1/x)$. The \gls{BFKL} equations do not contain any terms reflecting interference between gluon emitters, as they assume the hadron to be a dilute parton system. However, making the probability of emission of a new gluon dependent on the present gluon density by adding non-linear terms to the equations allows for saturation to be reached when gluon generation and gluon recombination balance out. The saturation scale $Q_s$ thus arises as the transverse momentum scale below which the new non-linear terms become comparable in magnitude to the old linear terms, leading to saturation. \cite{Albacete_2014}
 
 %These new non-linear terms have coefficients that are inverse powers of energy scales, $(1/Q)^n$; they control when the new terms become comparable to the old linear terms, and thus act as saturation scales, $Q_s$. \cite{Albacete_2014}
 
-Figure \ref{fig:DGLAPvsBFKL} illustrates the evolution of the parton content of the proton when its characterizing functions are evolved via the \gls{DGLAP} and the \gls{BFKL} equations. The upper left corner of this plot corresponds to the saturation region, where non-linear effects like recombination are thought to take over, otherwise gluon density growth as $x\to 0$ would violate unitarity.
+Figure \ref{fig:DGLAPvsBFKL} illustrates the evolution of the parton content of the proton when its characterizing functions are evolved via the \gls{DGLAP} and the \gls{BFKL} equations. The upper left corner of this plot corresponds to the saturation region, where non-linear effects like recombination are thought to take over, otherwise gluon density growth in the $x\to 0$ limit would violate unitarity.
 %QCD evolution equations which attempt to incorporate this effect have additional, non-linear, density-dependent terms, such as the \gls{GRL-MQ} equation.
 \begin{figure}[h]
     \centering
@@ -346,7 +346,7 @@ So far, the framework's dependence on the arbitrary choice of a $+$-momentum sca
 Thus, choosing a different $\Lambda^+$ leads to different final-state observable values, amounting to a quantum correction to the classical theory.
 %Consider changing the momentum scale from an initial value of $\Lambda_+$ to $\Lambda'_+$ -- this alters the value of final-state observables calculated with the \gls{CGC} framework. 
 %In order to incorporate these quantum corrections into the effective theory,
-However, $W$, $\rho$ or correlators of $\rho$ may be renormalized, so as to incorporate the effect of these low-$x$ emmiters into the theory by changing the distribution of static sources. 
+However, $W$, $\rho$ or correlators of $\rho$ may be renormalized so as to incorporate the effect of these low-$x$ emmiters into the theory by changing the distribution of static sources. 
 %However, it is possible to renormalize $\rho$, correlators of $\rho$ or the probability distribution $W$ so as to incorporate these quantum corrections into the \gls{CGC} effective theory. This preserves the value of the observables, making them independent of $\Lambda^+$ while keeping the calculation procedure strictly classical \citep{Albacete_2014}.  
 This keeps the calculation strictly classical while incorporating quantum corrections. \citep{Albacete_2014}
 Choosing to incorporate the quantum corrections into $W$, which then becomes dependent on the $+$-momentum scale, $W_{\Lambda^+}$, its evolution with $\Lambda^+$ is ruled by the \gls{JIMWLK} equation (read ``Jim-Walk") \cite{Gelis_2010}.
@@ -357,21 +357,24 @@ In spite of this achievement, an initial probability distribution $W_{\Lambda^+_
 The \gls{MV} model's functional probability distribution $W_{\text{MV}}$ %and corresponding charge density 2-point correlator are 
 is motivated physically by the characteristics of large nuclei: \citep{Gelis_Habilitation}
 \begin{itemize}
-	\item[1)] Due to color confinement, color charge within different nucleons should be uncorrelated. Since charge densities at different transverse positions $\mathbf{x}_\perp$ and $\mathbf{y}_\perp$ are associated with different nucleons/longitudinal superpositions of nucleons, $\rho(\mathbf{x}_\perp)$ and $\rho(\mathbf{y}_\perp)$ should also be uncorrelated.
-	\item[2)] For large nuclei, at least at central positions, transverse color charge density results from the sum of many longitudinally aligned nucleons. Since the color charge of those nucleons is uncorrelated, then $\rho(\mathbf{x}_\perp)$ is a sum of uncorrelated variables. Therefore, the Central Limit Theorem applies, and $\rho(\mathbf{x}_\perp)$ should follow a Gaussian distribution.
+	\item[1)] Due to color confinement, color charge within different nucleons should be uncorrelated. Since charge densities at different transverse positions $\mathbf{x}_\perp$ and $\mathbf{y}_\perp$ are associated with different nucleons,
+	%/longitudinal superpositions of nucleons, 
+	$\rho$ at different transverse positions $\mathbf{x}_\perp$ and $\mathbf{y}_\perp$ should also be uncorrelated.
+	\item[2)] For large nuclei, at least at central positions, the transverse color charge density $\sigma(\mathbf{x}_\perp) \equiv \int \diff x^- \rho(x^-, \mathbf{x_\perp})$ results from the sum of many longitudinally aligned nucleons. Since the color charge of those nucleons is uncorrelated, then $\sigma(\mathbf{x}_\perp)$ is a sum of uncorrelated variables. Therefore, the Central Limit Theorem applies, and $\sigma(\mathbf{x}_\perp)$ should follow a Gaussian distribution.
 \end{itemize}
 
-The form of $W_{\text{MV}}$, apart from a normalization constant $C$, is \citep{Albacete_2014} \textcolor{red}{\citep{Carrington_2022}}:
+%The form of $W_{\text{MV}}$, apart from a normalization constant $C$, is \citep{Albacete_2014} \textcolor{red}{\citep{Carrington_2022}}:
 
 %\textcolor{blue}{[Some authors use $\mu(x^-)$, $\rho(x^-, \mathbf{x}_\perp)$ for $W$ \citep{Albacete_2014} or for the 2-point correlator \cite{Lappi_notes}. From what I saw, only \cite{Gelis_Habilitation} introduces the MV model without the $x^-$ coordinate here, but for $W[\rho_a]$ instead of $W[\rho]$.][Should I not factorize the $x^-$ as soon as I do, so that I can use those results here?]}
-\begin{equation}
-	W_\text{MV}[\rho] = C \exp \left[ - \int \diff x^- \diff^2 \mathbf{x}_\perp \frac{\rho^a(x^-,\mathbf{x_\perp})\rho^a(x^-,\mathbf{x_\perp})}{2 \mu(x^-)^2 } \right]
-\end{equation}
-which has an associated charge density two-point correlator:
+%\begin{equation}
+%	W_\text{MV}[\rho] = C \exp \left[ - \int \diff x^- \diff^2 \mathbf{x}_\perp \frac{\rho^a(x^-,\mathbf{x_\perp})\rho^a(x^-,\mathbf{x_\perp})}{2 \mu(x^-)^2 } \right]
+%\end{equation}
+The gaussian form for $W_\text{MV}$ has an associated charge density two-point correlator:
 \begin{equation}
 	\left< \rho_a(x^-,\mathbf{x}_\perp) \rho_b (y^-,\mathbf{y}_\perp) \right> =  \delta^{ab} \delta^2 (\mathbf{x}_\perp - \mathbf{y}_\perp) \delta (x^- - y^-) \rho(x^-, \mathbf{x}_\perp)
 	\label{eq:MV_charge_correlator}
 \end{equation}
+which will be used to compute the two-point gluon field correlator in the space between the nuclei post-collision.
 %\textcolor{red}{How do I relate these two?}
 
 %\textcolor{red}{[Explain $\mu/\lambda$].}
@@ -564,7 +567,7 @@ the $U$ operator's dependence on $x^-$ turns out to be of the form:
 		U(+\infty,\mathbf{x}_\perp), & x^->0
 	\end{cases}
 \end{equation}
-which allows factoring the $x^-$ dependence of the $A^i_\text{LC}$ fields:
+which allows factoring out the $x^-$ dependence of the $A^i_\text{LC}$ fields:
 \begin{equation}
 	A^i_\text{LC} (x^-, \mathbf{x}_\perp) \equiv \theta(x^-) \alpha^i_\text{LC} (\mathbf{x}_\perp)
 \label{eq:A^i_factorization}
@@ -697,7 +700,7 @@ In the interior of the third quadrant, the currents $J_1^\mu$ and $J_2^\mu$ (Eq.
 \end{equation}
 
 %Before moving on to their treatment, a discussion of the boundary conditions to be used to connect the solution in the forward light-cone with the already-found solutions in the pre-collision quadrants is in order. It is possible to obtain, out of the already-found fields in the pre-collision quadrants, boundary conditions along the edges of the forward light-cone. A detailed derivation of these boundary conditions may be found in \cite[Appendix C]{Carrington_2022_Energy_Momentum_Tensor}. They are obtained by first considering that the longitudinal width of the sources is finite and greater than 0, rather than infinitely thin as in Eq. (2.32), then integrating the Yang-Mills equations over a path (Eq. (\ref{eq:boundary_alpha})) and an area (Eq. (\ref{eq:boundary_transverse})) which cross the light-cone, and finally taking the limit where the width goes to zero. They are:
-Before moving on to their treatment, a discussion of the boundary conditions to be used to connect the solution in the forward light-cone with the found solutions in the pre-collision quadrants is in order. It is possible to obtain, out of the found fields in the pre-collision quadrants, starting values for the fields in the forward light-cone at $\tau = 0^+$. This is usually done by requiring that, using the ansatz in Eq. (\ref{eq:ansatz}), the Yang-Mills equations be regular at $\tau = 0$. That is, their singularities approaching the light cone from the inside and outside should match. \cite{Guerrero_Rodr_guez_2021} They may also be obtained by first considering that the longitudinal width of the sources is finite and greater than $0$, rather than infinitely thin as in Eq. (\ref{eq:thin_rho}), then integrating the Yang-Mills equations over a path (Eq. (\ref{eq:boundary_alpha})) and an area (Eq. (\ref{eq:boundary_transverse})) which cross the light-cone, and finally taking the limit where the width of the sources goes to zero. \cite[Appendix C]{Carrington_2022_Energy_Momentum_Tensor} The obtained boundary conditions are:
+Before moving on to their treatment, a discussion of the boundary conditions to be used to connect the solution in the forward light-cone with the found solutions in the pre-collision quadrants is in order. It is possible to obtain, out of the found fields in the pre-collision quadrants, starting values for the fields in the forward light-cone at $\tau = 0^+$. This is usually done by requiring that, using the ansatz in Eq. (\ref{eq:ansatz}), the Yang-Mills equations be regular at $\tau = 0$. That is, their singularities when approaching the light cone from the inside and outside should match. \cite{Guerrero_Rodr_guez_2021}\footnote{The boundary conditions may also be obtained by first considering that the longitudinal width of the sources is finite and greater than $0$, rather than infinitely thin as in Eq. (\ref{eq:thin_rho}), then integrating the Yang-Mills equations over a path (Eq. (\ref{eq:boundary_alpha})) and an area (Eq. (\ref{eq:boundary_transverse})) which cross the light-cone, and finally taking the limit where the width of the sources goes to zero. \cite[Appendix C]{Carrington_2022_Energy_Momentum_Tensor}} The obtained boundary conditions are:
 \begin{subequations}
 \label{eq:boundary_conditions}
 \begin{align}
@@ -952,11 +955,11 @@ And the remaining fields:
 
 %The previous section has ended with expressions for the chromodynamic fields $\mathbf{E}$ and $\mathbf{B}$ out of the gluon fields $\alpha$. In the next chapter, the procedure for extracting macroscopic information about the pre-hydrodynamic stage will be presented, and it will require the calculation of chromodynamic field correlators
 
-The two-point gluon field correlator, 
+The two-point gluon field correlator of the pre-collision potentials, 
 \begin{equation}
 	\left< \alpha^i_{pa} (\mathbf{x}_\perp) \alpha^j_{qb} (\mathbf{y}_\perp) \right>
 \end{equation}
-will be a useful quantity for Chapter \ref{ch:merge}, and it is computable within the present formalism for the pre-collision potentials. Furthermore, the two-point gluon field correlator, when calculated in light-cone gauge, corresponds to the Weizsäcker-Williams gluon distribution, a \gls{PDF} of the gluon (multiplied by $x$). The correlator should be $0$ for gluon fields from different nuclei, $p \neq q$, as they are causally unrelated, and for different colors, $a \neq b$ \cite{Lappi:2017skr}.
+will be a useful quantity for Chapter \ref{ch:merge}, where correlators of chromodynamic fields will need to be calculated, and is computable within the present formalism for the pre-collision potentials. Furthermore, the two-point gluon field correlator, when calculated in the light-cone gauge, corresponds to the Weizsäcker-Williams gluon distribution, a quantity which may be factorized into \glspl{PDF} of the gluon (multiplied by $x$). \cite{Dumitru:2017ftq} The correlator should be $0$ for gluon fields from different nuclei, $p \neq q$, as they are causally unrelated, and for different colors, $a \neq b$. \cite{Lappi:2017skr}
 
 
 A general form for the correlator in heavy ion collisions is: \cite{Lappi:2017skr}
@@ -966,7 +969,7 @@ A general form for the correlator in heavy ion collisions is: \cite{Lappi:2017sk
 	\left( \delta^{ij} G_p (\mathbf{x}_\perp,\mathbf{y}_\perp) + \left(\delta^{ij} - 2 \frac{r^i r^j}{r^2} \right) h_p (\mathbf{x}_\perp,\mathbf{y}_\perp) \right)
 \label{eq:general_correlator}
 \end{equation}
-where $\mathbf{r} \equiv \mathbf{x}_\perp - \mathbf{y}_\perp$, and $G$ and $h$ are called the unpolarized and polarized gluon distributions, respectively.\footnote{$G$ and $h$ are actually the Hankel transforms of the unpolarized and polarized gluon distributions, $\tilde{G}\big((\mathbf{x}_\perp + \mathbf{y}_\perp)/2,k\big)$  and $\tilde{h}\big((\mathbf{x}_\perp + \mathbf{y}_\perp)/2,k\big)$.}
+where $\mathbf{r} \equiv \mathbf{x}_\perp - \mathbf{y}_\perp$, and $G$ and $h$ are called the unpolarized and polarized gluon distributions, respectively.\footnote{$G$ and $h$ are actually the Hankel transforms of the unpolarized and polarized gluon distributions, $\tilde{G}\big((\mathbf{x}_\perp + \mathbf{y}_\perp)/2,k\big)$  and $\tilde{h}\big((\mathbf{x}_\perp + \mathbf{y}_\perp)/2,k\big)$, but they are given these names for simplicity.}
 
 The product of two correlators, each one for one of the incoming nuclei, will appear further ahead in this work. Defining it as a tensor $C$,
 \begin{equation}
@@ -987,7 +990,7 @@ C^{im~jn}_{bd~ce} (\mathbf{x}_\perp,\mathbf{y}_\perp) & = \frac{\delta^{bd}\delt
 \end{align}
 \label{eq:correlator_contractions}
 \end{subequations}
-The simple forms of these contractions in terms of $G$ and $h$ functions are the motivation for the separation of the $\delta^{ij}$ and $r^i r^j$ components of the corrrelator as it is done in Eq. (\ref{eq:general_correlator}).
+The simple forms of these contractions in terms of the $G$ and $h$ functions are the motivation for the separation of the $\delta^{ij}$ and $r^i r^j$ components of the corrrelator as it is done in Eq. (\ref{eq:general_correlator}).
 
 \subsection{In the MV model}
 
@@ -998,7 +1001,7 @@ Obtaining the explicit forms of the gluon distributions $G$ and $h$ within the \
 \end{equation}
 
 
-The Green's function should obey the equation:
+It should obey the equation:
 \begin{equation}
 	 - \nabla_\perp^2 \mathcal{G} (\mathbf{x}_\perp) = \delta (\mathbf{x}_\perp)
 \end{equation}
@@ -1010,9 +1013,11 @@ where $K_0$ is the modified Bessel function of the second kind of degree $0$. Th
 \begin{equation}
 	- (\nabla^2_\perp - m^2) \Phi(x^-, \mathbf{x}_\perp) = g \rho (x^-,\mathbf{x}_\perp)
 \end{equation}
-which screens the color charges, limiting long-distance interactions across the color-charge discs.\footnote{Without the introduction of the infrared regulator, $\mathcal{G}(\mathbf{x}_\perp)$ is proportional to $-\ln |\mathbf{x}_\perp|$, which encodes long-distance interactions. Adding the regulator, $\mathcal{G}(\mathbf{x}_\perp)$ becomes $\frac{1}{2\pi} K_0 (m |\mathbf{x}_\perp|)$, which behaves asymptotically as $\mathcal{G}(\mathbf{x}_\perp \to \infty) \propto e^{-m |\mathbf{x}_\perp|} / \sqrt{m |\mathbf{x}_\perp|}$.} This, effectively, roughly encodes confinement into the solution, an aspect of the Strong Force which would not arise from the Yang-Mills equations on their own. \cite{Carrington_2022,Guerrero_Rodr_guez_2021} Since the characteristic length over which the interaction decays is $1/m$, the value $m = \qty{200}{MeV} \approx \Lambda_{\text{QCD}}$ is chosen.
+which screens the color charges, limiting long-distance interactions across the color-charge discs.\footnote{Without the introduction of the infrared regulator, $\mathcal{G}(\mathbf{x}_\perp)$ is proportional to $-\ln |\mathbf{x}_\perp|$, thus encoding long-distance interactions. Adding the regulator, $\mathcal{G}(\mathbf{x}_\perp)$ becomes $\frac{1}{2\pi} K_0 (m |\mathbf{x}_\perp|)$, which behaves asymptotically as $\mathcal{G}(\mathbf{x}_\perp \to \infty) \propto e^{-m |\mathbf{x}_\perp|} / \sqrt{m |\mathbf{x}_\perp|}$.} This, effectively, roughly encodes confinement into the solution, an aspect of the Strong Force which would not arise from the Yang-Mills equations on their own. \cite{Carrington_2022,Guerrero_Rodr_guez_2021} Since the characteristic length over which the interaction decays is $1/m$, the value $m = \qty{200}{MeV} \approx \Lambda_{\text{QCD}}$ is chosen.
 
-Using this Green's function, the \gls{MV} model's two-point gluon field correlator may be explicitly calculated, as was done in \cite[Appendix D]{Carrington_2022_Energy_Momentum_Tensor}. If the nucleus in question is given a uniform color charge number distribution, $\mu(\mathbf{x}_\perp) = \mu$, the unpolarized and polarized gluon distributions assume a manageable form. \cite{Carrington_2022,Guerrero_Rodr_guez_2021}\footnote{\cite{Carrington_2022}'s definition of $\mu$ and \cite{Guerrero_Rodr_guez_2021}'s parametrization of the correlator are used here.}
+Using this Green's function, the \gls{MV} model's two-point gluon field correlator may be explicitly calculated, as was done in \cite[Appendix D]{Carrington_2022_Energy_Momentum_Tensor}. It is possible to reach a manageable form for $G$ and $h$ if the nucleus' color charge density's longitudinal and transverse dependence may be factorized, $\rho (x^-, \mathbf{x}_\perp) \equiv \lambda (x^-) \mu (\mathbf{x}_\perp)$,\footnote{$\lambda$ is normalized so that its integral is $1$, $\int \diff x^- \lambda(x^-) = 1$. This makes $\mu$ the area charge density distribution.} made to be transversally homogenous, $\mu(\mathbf{x}_\perp) \equiv \mu$, and peaked as a Dirac delta in the longitudinal direction, $\lambda(x^-) = \delta (x^-)$.
+% in question is given a uniform color charge number distribution, $\mu(\mathbf{x}_\perp) = \mu$, the unpolarized and polarized gluon distributions assume a manageable form.
+\cite{Carrington_2022,Guerrero_Rodr_guez_2021}\footnote{\cite{Carrington_2022}'s definition of $\mu$ and \cite{Guerrero_Rodr_guez_2021}'s parametrization of the correlator are used here.}
 \begin{subequations}
 \begin{align}
 G_{\text{MV}}(r) & = \frac{g^{2}\mu}{4\pi} ( mrK_{1}(mr) - 2K_{0}(mr) )
@@ -1028,7 +1033,8 @@ where $\mathbf{r}_\perp \equiv \mathbf{x}_\perp - \mathbf{y}_\perp$ and $ r \equ
 In the ultraviolet limit ($r \to 0$), the fractions at the r.h.s. of Eqs. (\ref{eq:unregularized_MV_G_h}) approach $1$, and so does $mrK_1(mr)$; however, due to the $K_0 (mr)$ term, $G_{\text{MV}}$ diverges logarithmically, and so must be regularized. A logarithmic scaling of the unpolarized gluon distribution with distance is encouraging, as it seems analogous to the \gls{DGLAP} evolution equations' results. \cite{Guerrero_Rodr_guez_2021}
 %\textcolor{red}{[Ask for help with the DGLAP interpretation]}.
 
-In \cite{Guerrero_Rodr_guez_2021}, $G_\text{MV}$ is regularized by replacing the coupling constant $g$ with a running coupling in $r$: \textcolor{red}{[Ask about $g(\mu)^2$ --  why is the asymptotic value of $g$ the value of $g$ at the scale $\mu$?]}
+In \cite{Guerrero_Rodr_guez_2021}, $G_\text{MV}$ is regularized by replacing the coupling constant $g$ with a running coupling in $r$: 
+%\textcolor{red}{[Ask about $g(\mu)^2$ --  why is the asymptotic value of $g$ the value of $g$ at the scale $\mu$?]}
 \begin{equation}
 	g(r^2)^2 = \frac{g(\mu)^2}{\ln\left( \frac{4e^{-2\gamma_e-1}}{m^2 r^2} + e\right)}.
 \end{equation}
