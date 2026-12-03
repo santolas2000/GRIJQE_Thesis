@@ -98,14 +98,14 @@ The proton's (and, therefore, the heavy ion's) content may thus be thought of as
 
 \section{The QCD Lagrangian}
 
-In studying a system where strong interactions are dominant, one turns to the QCD Lagrangian, which encodes those interactions. It is a functional of the quark fields, $\psi$, which are 4-component Dirac spinors (with $\overline{\psi} = \psi^\dagger \gamma^0$ being the quark field's Dirac adjoint), and of the gluon fields (also called color fields), $A^a_\mu$, which are real-valued four-vectors; both are functions of spacetime. For a theory with $N_c$ colors and $N_f$ flavors of quarks each with mass $m_f$,
+In studying a system where strong interactions are dominant, one turns to the QCD Lagrangian, which encodes those interactions. It is a functional of the quark fields, $\psi$, which are 4-component Dirac spinors (with $\overline{\psi} = \psi^\dagger \gamma^0$ being a quark field's Dirac adjoint), and of the gluon fields (also called color fields), $A^a_\mu$, which are real-valued four-vectors; both are functions of spacetime. For a theory with $N_c$ colors and $N_f$ flavors of quarks each with mass $m_f$,
 % in the presence of external color charge sources $J^\mu (x)$,
  the Lagrangian is
 \begin{equation}
 	\mathcal{L}_\text{QCD} = \sum_{f=1}^{N_f}\overline{\psi}_f \left(i \gamma^\mu D_\mu - m_f \right) \psi_f - \frac{1}{2} \Tr_c \left[ F_{\mu \nu} F^{\mu \nu} \right] %\textcolor{blue}{-2 \Tr [A_\mu J^\mu]}
 	\label{eq:QCD_Lagrangian}
 \end{equation}
-where $D_\mu$, the covariant derivative, is given by:
+where $D_\mu$, the covariant derivative, is given by:\footnote{This convention for the covariant derivative, with a $+$ sign, is the one used in \cite{Guerrero_Rodr_guez_2021}. Choosing the opposite sign convention may require using different definitions further ahead, for example, for the path-ordering operator (see Section \ref{sec:solving_YM_one_nucleus}).}
 \begin{equation}
 	D_\mu =  \partial_\mu + i g A_\mu, \quad \text{where }  A_\mu = A_\mu^a T_a
 \end{equation}
@@ -121,13 +121,13 @@ and $F^{\mu \nu}$, the gluon field strength tensor, is given by:
 %\begin{equation}
 %	J_\mu \equiv J_\mu^a T^a
 %\end{equation}}
-where $g$ is the Strong Force's coupling constant; $T^a$ are the SU($N_c$) generators in the fundamental representation\footnote{Normalized such that $\Tr_c [T^a, T^b] = \delta^{ab}/2$}, and $f^{abc}$ are the SU($N_c$) structure constants. $\Tr_c$ denotes a color-trace, that is, a trace in color space, the space of the $T_a$ matrices' indices.
+where $g$ is the Strong Force's coupling constant; $T^a$ are the SU($N_c$) generators in the fundamental representation\footnote{Normalized such that $\Tr_c [T^a T^b] = \delta^{ab}/2$}, and $f^{abc}$ are the SU($N_c$) structure constants. $\Tr_c$ denotes a color-trace, that is, a trace in color space, the space of the $T_a$ matrices' indices.
 
 %where the 4-component Dirac spinor $\psi$ is the quark field, a function of spacetime; $\overline{\psi}$ is its Dirac adjoint, $ \psi^\dagger \gamma^0$; $m$ is that quark flavour's mass; $D^\mu$ is the covariant derivative, obtained from the four-vector $A^\mu$, which is in turn obtained from a linear combination of the SU($N_c$) generators in the fundamental representation, $T^a$, with the real-valued gluon fields $A_\mu^a$, functions of spacetime, serving as coefficients; $F^{\mu \nu}$ is called the gluon field strength tensor; and $\Tr_c$ denotes a color-trace, that is, a trace in color space, where the $T_a$ live.
 
 Writing the Lagrangian with all indices explicit,
 \begin{equation}
-	\mathcal{L}_{\text{QCD}} =  \sum_{f=1}^{N_f} \left(\psi_{\alpha f}^i \right)^*  \left( \gamma^0  \right)_{\alpha \beta} \left(i \left(\gamma^\mu \right)_{\beta \gamma} \left( \delta^{ij} \partial_\mu - i g A^a_\mu \left( T^a \right)^{ij} \right) - \delta_{\beta \gamma} \delta^{ij} m_f \right) \psi_{\gamma f}^j - \frac{1}{4} F_{\mu \nu}^a F^{\mu \nu}_a
+	\mathcal{L}_{\text{QCD}} =  \sum_{f=1}^{N_f} \left(\psi_{\alpha f}^i \right)^*  \left( \gamma^0  \right)_{\alpha \beta} \left(i \left(\gamma^\mu \right)_{\beta \gamma} \left( \delta^{ij} \partial_\mu + i g A^a_\mu \left( T^a \right)^{ij} \right) - \delta_{\beta \gamma} \delta^{ij} m_f \right) \psi_{\gamma f}^j - \frac{1}{4} F_{\mu \nu}^a F^{\mu \nu}_a
 	%\textcolor{blue}{- A_\mu^a J^\mu_a}
 	\label{eq:QCD_Lagrangian_Indices}
 \end{equation}
@@ -307,7 +307,7 @@ The parton content of the nucleus is thus divided into the group of high $+$-mom
 
 %\textcolor{red}{the absence of dynamic color fields gets rid of the first term. The influence of the static color sources on the system is brought back via the} addition of an external color source term to the \gls{QCD} Lagrangian. Equations \ref{eq:QCD_Lagrangian} and \ref{eq:QCD_Lagrangian_Indices} become, respectively,
 \begin{equation}
-	\mathcal{L}_\text{QCD}'  =  - \frac{1}{4} F_{\mu \nu}^a F^{\mu \nu}_a + A_\mu^a J^\mu_a 
+	\mathcal{L}_\text{QCD}'  =  - \frac{1}{4} F_{\mu \nu}^a F^{\mu \nu}_a - A_\mu^a J^\mu_a 
 	\label{eq:QCD_Lag_Current_indices}
 \end{equation}
 where $J^\mu \equiv J^\mu_a T^a$. The Lagrangian is thus written in terms of a static color current $J$, representing the high-$x$ partons, and of dynamic gluon fields $A$, representing the low-$x$ gluons.
@@ -409,14 +409,16 @@ The classical \gls{MV} model will be used, and quantum corrections will be left 
 \label{sec:solving_YM}
 
 \subsection{One nucleus}
+\label{sec:solving_YM_one_nucleus}
 First, the case of a single nucleus will be considered.  Nucleus 1 is chosen, moving in the positive $x^1$ direction.
 Solutions to the Yang-Mills equations for a single nucleus moving along the light-cone were first found analytically in \cite{McLerran:1993ka} for the classical case $D_{\mu}F^{\mu \nu} = J^\nu$.   %\textcolor{blue}{The very first papers' approach was to start off in light-cone gauge right away. Should I refer to this method too?}
 
 In the present work, the Yang-Mills equations in the case of a single nucleus are initially solved in the Lorenz, or covariant, gauge, where $\partial_\mu A^\mu=0$, following %the more recent solving of the full equations from 
 %\cite[Section 2.2]{Blaizot_2004}
-\cite{Blaizot_2004}\footnote{Note that this paper's covariant derivative definition is $D_\mu=\partial_\mu -igA_\mu$. However, this does not affect the final result.}. The solution is then brought to light-cone gauge, where $A^+=0$, an axial gauge condition, following the approach from 
+\cite{Blaizot_2004}.\footnote{Note that this paper's covariant derivative definition is $D_\mu=\partial_\mu -igA_\mu$. However, this does not affect the final result.}
+The solution is then brought to light-cone gauge, where $A^+=0$, an axial gauge condition, following the approach from 
 %\citep[Section 3A]{Carrington_2022}.
-\citep{Carrington_2022}. 
+\citep{Carrington_2022}.\footnote{This paper defines the covariant derivative as $D_\mu=\partial_\mu -igA_\mu$, leading to a missing $-$ sign in their result for $U$.}
 %\textcolor{blue}{(\citep{Kovner_1995}: "Using light cone gauge one has direct access to the gluon distribution functions of the parton model" -- I wasn't able to find a justification for this, in order to include it as a motivation to work in light-cone gauge. Is there any reference you know I could use?)}.
 Bringing the final solution to light-cone gauge is necessary, as this is the gauge where the parton distribution operators have the physical interpretation of quantifying the parton populations inside a hadron.
 % \citep{Kovner_1995}\citep[Section 5.1.1]{Lappi_high_energy}\citep[Section 2.4]{Iancu:2000hn}
@@ -442,7 +444,7 @@ The conservation equation and the Yang-Mills equations (in the Lorenz gauge) are
 	[D_\mu, F^{\mu \nu}] = J^\nu
 	\end{cases} \Leftrightarrow
 	\begin{cases}
-	\partial_\mu J^\mu = -ig[A_\mu, J^\mu]  \\
+	\partial_\mu J^\mu = - ig[A_\mu, J^\mu]  \\
 	\partial_\mu \partial^\mu A^\nu = J^\nu - ig [A_\mu, F^{\mu \nu} + \partial^\mu A^\nu]
 	\end{cases}
 \end{equation}
@@ -450,7 +452,7 @@ The conservation equation and the Yang-Mills equations (in the Lorenz gauge) are
 A solution may be built by solving this system iteratively, for the fields and current expanded in terms of powers of the color number charge density, $\rho$. The terms of order $(n)$ are obtained from those of lower orders by:
 \begin{equation}
 	\begin{cases}
-	\partial_\mu J_{(n)}^\mu = -ig[A_\mu, J^\mu]_{(n)}  \\
+	\partial_\mu J_{(n)}^\mu = - ig[A_\mu, J^\mu]_{(n)}  \\
 	\partial_\mu \partial^\mu A_{(n)}^\nu = J_{(n)}^\nu - ig [A_\mu, F^{\mu \nu} + \partial^\mu A^\nu]_{(n)}
 	\end{cases}
 \end{equation}
@@ -492,49 +494,50 @@ Once again requiring that the current and fields vanish in the far past
 \end{gather}
 \end{subequations}
 
-Finally, in order to move to light-cone gauge, where the $+$-component of $A$ is null, the appropriate gauge transformation matrix $U$ must be found:
+Finally, in order to move to light-cone gauge, where the $+$-component of $A$ is null, the appropriate gauge transformation matrix $U$ must be found:\footnote{Note that, under this gauge transformation, the quark fields would transform as $\psi \to U^\dagger \psi$.}
 \begin{equation}
-	A^\mu_\text{LC} = U^\dagger A^\mu U + \frac{i}{g} U^\dagger \partial^\mu U
+	A^\mu_\text{LC} = U^\dagger A^\mu U - \frac{i}{g} U^\dagger \partial^\mu U
 \label{eq:gauge_transformation}
 \end{equation}
 
 It may be found by solving the equation:
 \begin{equation}
-	A_{\text{LC}}^{+}=0 ~ \Leftrightarrow ~ U^\dagger A^+ U + \frac{i}{g} U^\dagger \partial^+ U = 0 ~ \Leftrightarrow ~ A^+ U + \frac{i}{g} \partial_- U = 0 ~ \Leftrightarrow ~ \partial_- U = ig A^+ U
+	A_{\text{LC}}^{+}=0 ~ \Leftrightarrow ~ U^\dagger A^+ U - \frac{i}{g} U^\dagger \partial^+ U = 0 ~ \Leftrightarrow ~ A^+ U - \frac{i}{g} \partial_- U = 0 ~ \Leftrightarrow ~ \partial_- U = -ig A^+ U
+\label{eq:U_diff_eq}
 \end{equation}
 which admits a solution of the type $U(x^-,\mathbf{x}_\perp)$ and may be solved iteratively in its integral form:
 \begin{gather}
-	U(x^-,\mathbf{x}_\perp) = U(x^-_0, \mathbf{x}_\perp) + ig \int_{x^-_0}^{x^-} \diff z A^+ (z, \mathbf{x}_\perp) U (z, \mathbf{x}_\perp)
+	U(x^-,\mathbf{x}_\perp) = U(x^-_0, \mathbf{x}_\perp) - ig \int_{x^-_0}^{x^-} \diff z A^+ (z, \mathbf{x}_\perp) U (z, \mathbf{x}_\perp)
 \end{gather}
 \begin{alignat}{2}
 	U(x^-,\mathbf{x}_\perp) & = \lim_{n \to \infty} \Bigg( \mathds{1} 
-	 && + ig\int_{x_0^-}^{x^-}  \diff z_0 A^+ (z_0) 
-	+ (ig)^2\int_{x_0^-}^{x^-} \diff z_0 \int_{x_0^-}^{z_0} \diff z_1 A^+ (z_0) A^+ (z_1) + ... \nonumber \\ 
-	& && + (ig)^n\int_{x_0^-}^{x^-} \diff z_0  \int_{x_0^-}^{z_0} \diff z_1 ...  \int_{x_0^-}^{z_{n-1}} \diff z_n ~ A^+ (z_0) A^+ (z_1) ...  A^+ (z_n)
+	 && - ig\int_{x_0^-}^{x^-}  \diff z_0 A^+ (z_0) 
+	+ (-ig)^2\int_{x_0^-}^{x^-} \diff z_0 \int_{x_0^-}^{z_0} \diff z_1 A^+ (z_0) A^+ (z_1) + ... \nonumber \\ 
+	& && + (-ig)^n\int_{x_0^-}^{x^-} \diff z_0  \int_{x_0^-}^{z_0} \diff z_1 ...  \int_{x_0^-}^{z_{n-1}} \diff z_n ~ A^+ (z_0) A^+ (z_1) ...  A^+ (z_n)
 	 \Bigg) U(x_0^-,\mathbf{x}_\perp) \nonumber \\
 	 & = \lim_{n \to \infty} \Bigg( \mathds{1} 
-	 && + ig\int_{x_0^-}^{x^-}  \diff z_0 A^+ (z_0) 
-	+ \frac{(ig)^2}{2} \int_{x_0^-}^{x^-} \diff z_0 \int_{x_0^-}^{x^-} \diff z_1  \mathcal{P}^- \Big \{ A^+ (z_0) A^+ (z_1) \Big \} + ... \nonumber \\ 
-	& && + \frac{(ig)^n}{n!}\int_{x_0^-}^{x^-} \diff z_0  \int_{x_0^-}^{x^-} \diff z_1 ...  \int_{x_0^-}^{x^-} \diff z_n ~ \mathcal{P}^- \Big \{ A^+ (z_0) A^+ (z_1) ...  A^+ (z_n) \Big \}
+	 && - ig\int_{x_0^-}^{x^-}  \diff z_0 A^+ (z_0) 
+	+ \frac{(-ig)^2}{2} \int_{x_0^-}^{x^-} \diff z_0 \int_{x_0^-}^{x^-} \diff z_1  \mathcal{P}^- \Big \{ A^+ (z_0) A^+ (z_1) \Big \} + ... \nonumber \\ 
+	& && + \frac{(-ig)^n}{n!}\int_{x_0^-}^{x^-} \diff z_0  \int_{x_0^-}^{x^-} \diff z_1 ...  \int_{x_0^-}^{x^-} \diff z_n ~ \mathcal{P}^- \Big \{ A^+ (z_0) A^+ (z_1) ...  A^+ (z_n) \Big \}
 	 \Bigg) U(x_0^-,\mathbf{x}_\perp) \nonumber \\
-	 & \equiv \mathcal{P}^- \exp  \Bigg[&& ig \int_{x^-_0}^{x^-} \diff z A^+ (z, \mathbf{x}_\perp) \Bigg] U(x_0^-,\mathbf{x}_\perp)
+	 & \equiv \mathcal{P}^- \exp  \Bigg[&& - ig \int_{x^-_0}^{x^-} \diff z A^+ (z, \mathbf{x}_\perp) \Bigg] U(x_0^-,\mathbf{x}_\perp)
 \end{alignat}
-where the dependence of the $A^+$ fields on $\mathbf{x}_\perp$ was only shown explicitly in the last line and $\mathcal{P}^-$ is the path-ordering operator for the $x^-$ variable; that is, it orders the $A^+$ field operators from right to left in descending order of their $x^-$ argument:
+where the dependence of the $A^+$ fields on $\mathbf{x}_\perp$ was only shown explicitly in the last line and $\mathcal{P}^-$ is the path-ordering operator for the $x^-$ variable; that is, it orders the $A^+$ field operators from left to right in descending order of their $x^-$ argument:\footnote{This is the ``left-later'' convention for the path ordering operator. In this context, the ``right-later'' convention would be appropriate if the gluon field operators appeared in the opposite order, which would happen had Eq. }
 \begin{gather}
 	x^-_n \geq x^-_{n-1} \geq ... \geq x_1^- \implies \mathcal{P}^- \left \{A^+(x^-_{p_n}) A^+(x^-_{p_{n-1}}) ... A^+(x_{p_1}^-) \right \} \equiv A^+(x^-_n) A^+(x^-_{n-1}) ... A^+(x_1^-) \\
 	\text{with $\{p_n, p_{n-1}, ..., p_1\}$ some permutation of $\{n, n-1, ..., 1\}$} \nonumber
 \end{gather}
-Additionally,  $\mathcal{P}^-\exp[ig\int_{x^-_0}^{x^-} \diff z A^+ (z, \mathbf{x}_\perp)]$ is called the path-ordered exponential of the $ig\int_{x^-_0}^{x^-} \diff z A^+ (z, \mathbf{x}_\perp)$ integral.
+Additionally,  $\mathcal{P}^-\exp[-ig\int_{x^-_0}^{x^-} \diff z A^+ (z, \mathbf{x}_\perp)]$ is called the path-ordered exponential of the $-ig\int_{x^-_0}^{x^-} \diff z A^+ (z, \mathbf{x}_\perp)$ integral.
 
 This solution corresponds to a Wilson Line,
 \begin{equation}
-	\mathcal{P}^- \exp  \Bigg[ig \int_{x_0^-}^{x^-} \diff z A^+ (z, \mathbf{x}_\perp) \Bigg] \equiv W[A^+](x^-, x_0^-,\mathbf{x}_\perp)
+	\mathcal{P}^- \exp  \Bigg[-ig \int_{x_0^-}^{x^-} \diff z A^+ (z, \mathbf{x}_\perp) \Bigg] \equiv W[A^+](x^-, x_0^-,\mathbf{x}_\perp)
 \end{equation}
-These objects frequently appear in calculations in the \gls{CGC} framework. One physical interpretation of a Wilson Line is as the matrix for the rotation in color space that a high-energy quark experiences when traversing a color field eikonally -- that is, having negligible momentum exchange with the color field \cite{Solana_lectures}. Indeed, one way to turn the initial expression for the color current (Eq. (\ref{eq:+_Current})) into a covariantly conserved one is to add Wilson line operators to it reflecting the color rotation it suffers as it traverses the gluon fields: $J^\mu(x^-,\mathbf{x_\perp}) \to W[A^-](x^+,x^+_0,\mathbf{x_\perp}) J^\mu(x^-,\mathbf{x_\perp}) W[A^-](x^+_0,x^+,\mathbf{x_\perp})$. Here, the Wilson lines serve as link operators bringing the original (at $x_0^+$) current, $J^\mu$, to the present, $x^+$. 
+These objects frequently appear in calculations in the \gls{CGC} framework. One physical interpretation of a Wilson Line is as the matrix for the rotation in color space that a high-energy quark experiences when traversing a color field eikonally -- that is, having negligible momentum exchange with the color field \cite{Solana_lectures}. Indeed, one way to make the initial color current (Eq. (\ref{eq:+_Current})) a covariantly conserved one is to add Wilson line operators to it reflecting the color rotation it suffers as it traverses the gluon fields: $J^\mu(x^-,\mathbf{x_\perp}) \to W[A^-](x^+,x^+_0,\mathbf{x_\perp}) J^\mu(x^-,\mathbf{x_\perp}) W[A^-](x^+_0,x^+,\mathbf{x_\perp})$.\footnote{$W[A^-](x^+_0,x^+,\mathbf{x_\perp})$ denotes the inverse of the first Wilson line, which is unitary.} Here, the Wilson lines serve as link operators bringing the original (at $x_0^+$) current, $J^\mu$, to the present, $x^+$. 
 
 It is possible to choose $x^-_0$ to be $-\infty$ and $U(x_0^-,\mathbf{x}_\perp)$ to be $\mathds{1}$ with $U$ remaining a solution: %\textcolor{red}{(Is this a part of residual gauge freedom?}
 \begin{equation}
-	U(x^-,\mathbf{x}_\perp) = \mathcal{P}^- \exp  \Bigg[ig \int_{-\infty}^{x^-} \diff z A^+ (z, \mathbf{x}_\perp) \Bigg]
+	U(x^-,\mathbf{x}_\perp) = \mathcal{P}^- \exp  \Bigg[-ig \int_{-\infty}^{x^-} \diff z A^+ (z, \mathbf{x}_\perp) \Bigg]
 \end{equation}
  %\textcolor{purple}{(Should add some reference to the celebrity of Wilson Lines in ths line of work.)}
 
@@ -547,8 +550,8 @@ the expressions for the gluon fields in light-cone gauge become:
 	A^-_\text{LC} & = 0 && \\
 	A^i_\text{LC} & = \frac{i}{g} U(x^-,\mathbf{x}_\perp)^\dagger ~ && \partial^i U(x^-,\mathbf{x}_\perp), \qquad i = 2,3\\
 	& \text{with} ~ U(x^-, \mathbf{x}_\perp) && =
-	\mathcal{P}^- \exp  \Bigg[ig \int_{-\infty}^{x^-} \diff z ~ \Phi (z, \mathbf{x}_\perp) \Bigg] \nonumber \\ 
-	&  &&  =  \mathcal{P}^- \exp  \Bigg[ig \int_{-\infty}^{x^-} \diff z ~  g \int \diff^2 \mathbf{y}_\perp \mathcal{G}(\mathbf{x_\perp} - \mathbf{y_\perp}) \rho(z,\mathbf{y}_\perp) \Bigg] \nonumber 
+	\mathcal{P}^- \exp  \Bigg[-ig \int_{-\infty}^{x^-} \diff z ~ \Phi (z, \mathbf{x}_\perp) \Bigg] \nonumber \\ 
+	&  &&  =  \mathcal{P}^- \exp  \Bigg[-ig \int_{-\infty}^{x^-} \diff z ~  g \int \diff^2 \mathbf{y}_\perp \mathcal{G}(\mathbf{x_\perp} - \mathbf{y_\perp}) \rho(z,\mathbf{y}_\perp) \Bigg] \nonumber 
 \end{alignat}
 \label{eq:A_lc_one_nucleus}
 \end{subequations}
@@ -611,8 +614,8 @@ Which generates the gluon fields, in the light-cone gauge\footnote{In this case,
 with
 \begin{align}
 	U_2(x^+, \mathbf{x}_\perp) & =
-	\mathcal{P}^+ \exp  \Bigg[ig \int_{-\infty}^{x^+} \diff z ~ \Phi_2 (z, \mathbf{x}_\perp) \Bigg] \nonumber  
-	=  \mathcal{P}^+ \exp  \Bigg[ig \int_{-\infty}^{x^+} \diff z ~  g \int \diff^2 \mathbf{y}_\perp \mathcal{G}(\mathbf{x_\perp} - \mathbf{y_\perp}) \tilde{\rho}_2(z,\mathbf{y}_\perp) \Bigg] \nonumber 
+	\mathcal{P}^+ \exp  \Bigg[-ig \int_{-\infty}^{x^+} \diff z ~ \Phi_2 (z, \mathbf{x}_\perp) \Bigg] \nonumber  
+	=  \mathcal{P}^+ \exp  \Bigg[-ig \int_{-\infty}^{x^+} \diff z ~  g \int \diff^2 \mathbf{y}_\perp \mathcal{G}(\mathbf{x_\perp} - \mathbf{y_\perp}) \tilde{\rho}_2(z,\mathbf{y}_\perp) \Bigg] \nonumber 
 \end{align}
 
 Expressions for the gluon fields around a single nucleus traveling at the speed of light have finally been obtained. Next, when studying the \gls{HIC} system of two colliding nuclei, they will be useful for evaluating the gluon fields in regions of spacetime causally related to only one of the nuclei, and for setting the boundary conditions for solving the Yang-Mills equations everywhere else.
@@ -761,19 +764,19 @@ Inserting Eq. (\ref{eq:ansatz}) into the Yang-Mills equations in comoving coordi
 \begin{align}
 	& Y^\tau = 0 \quad \Leftrightarrow \quad ig\tau \left[\alpha, \partial_\tau \alpha \right] - \frac{1}{\tau} \left[D_i, \partial_\tau \alpha^i \right] = 0 \\
 	& Y^\eta = 0 \quad \Leftrightarrow \quad \frac{1}{\tau} \partial_\tau \left( \frac{1}{\tau} \partial_\tau \left( \tau^2 \alpha \right) \right) - \left[D^i, \left[D^i, \alpha \right] \right] = 0 \\
-	& Y^i = 0 \quad \Leftrightarrow \quad \frac{1}{\tau} \partial_\tau \left( \tau \partial_\tau \alpha^i \right) - ig\tau^2 \left[\alpha, \left[D^i,\alpha \right] \right] - [D^j, F^{ji}] = 0
+	& Y^i = 0 \quad \Leftrightarrow \quad \frac{1}{\tau} \partial_\tau \left( \tau \partial_\tau \alpha^i \right) \textcolor{red}{-} ig\tau^2 \left[\alpha, \left[D^i,\alpha \right] \right] - [D^j, F^{ji}] = 0
 \end{align}
 \end{subequations}
 where $i,j=2,3$.
 
-These equations have no known analytical solution, but have been studied numerically and analytically via approximations. In this work, the approximation that will allow the analytical treatment of the equations is their linearization; that is, the neglect of second or higher order terms in the fields
+These equations have no known analytical solution, but have been studied numerically and analytically via approximations. In this work, the approximation that will allow the analytical treatment of the equations is their linearization; that is, the neglect of second or higher order terms in the fields.
 %, which was first done in \cite{}
-. This  will naturally do away with gauge invariance, as the value of the neglected terms changes according to the used gauge. Therefore, one must choose the proper gauge, which minimizes the influence of these terms, before linearizing the equations. Two criteria are put forward in \cite{Guerrero_Rodr_guez_2021}: keeping the result independent of $\eta$ suggests that the gauge transformation matrix should be independent of $\eta$ as well; additionally, since there are no color charge sources in the interior of the forward light-cone that would generate a static Coulomb field,
+This  will naturally do away with gauge invariance, as the value of the neglected terms changes according to the used gauge. Therefore, one must choose the proper gauge, which minimizes the influence of these terms, before linearizing the equations. Two criteria are put forward in \cite{Guerrero_Rodr_guez_2021}: keeping the result independent of $\eta$ suggests that the gauge transformation matrix should be independent of $\eta$ as well; additionally, since there are no color charge sources in the interior of the forward light-cone that would generate a static Coulomb field,
 the Fock-Schwinger gauge condition ($A^\tau = 0$) is maintained\footnote{Maintaining the Fock-Schwinger gauge also ensures that $A^-$ remains $0$ in the support of the right-moving current and $A^+$ remains $0$ in the support of the left-moving current, doing away with the complicated Wilson Line operators that would be needed to ensure their covariant conservation.}, which can be achieved by requiring the gauge transformation to be independent of $\tau$. Thus, the inverse gauge transformation is:
 \begin{subequations}
 \begin{gather}
 	\alpha(\tau,\mathbf{x}_\perp) = V (\mathbf{x}_\perp) \beta(\tau,\mathbf{x}_\perp) V^\dagger (\mathbf{x}_\perp) \\
-	\alpha^i(\tau,\mathbf{x}_\perp) = V (\mathbf{x}_\perp) \left( \beta(\tau,\mathbf{x}_\perp) - \frac{1}{ig} \partial^i \right) V^\dagger (\mathbf{x}_\perp)
+	\alpha^i(\tau,\mathbf{x}_\perp) = V (\mathbf{x}_\perp) \left( \beta(\tau,\mathbf{x}_\perp) + \frac{1}{ig} \partial^i \right) V^\dagger (\mathbf{x}_\perp)
 \end{gather}
 \end{subequations}
 which makes the linearized Yang-Mills equations for the fields in the new gauge, 
@@ -798,8 +801,8 @@ The remaining gauge freedom allows setting $\partial_i \beta^i = 0$, a Coulomb g
 Taking the transverse position Fourier transform on both sides,
 \begin{subequations}
 \begin{gather}
-	\beta (\tau, \mathbf{x}_\perp) = \iint \frac{\diff^2 \mathbf{k}_\perp}{(2\pi)^2} ~ e^{i (k_\perp)^j (x_\perp)_j} \tilde{\beta} (\tau, \mathbf{k}_\perp) \\
-	\beta^i (\tau, \mathbf{x}_\perp) = \iint \frac{\diff^2 \mathbf{k}_\perp}{(2\pi)^2} ~ e^{i (k_\perp)^j (x_\perp)_j} \tilde{\beta}^i (\tau, \mathbf{k}_\perp)
+	\beta (\tau, \mathbf{x}_\perp) = \iint \frac{\diff^2 \mathbf{k}_\perp}{(2\pi)^2} ~ e^{\textcolor{purple}{-}i (k_\perp)^j (x_\perp)_j} \tilde{\beta} (\tau, \mathbf{k}_\perp) \\
+	\beta^i (\tau, \mathbf{x}_\perp) = \iint \frac{\diff^2 \mathbf{k}_\perp}{(2\pi)^2} ~ e^{\textcolor{purple}{-}i (k_\perp)^j (x_\perp)_j} \tilde{\beta}^i (\tau, \mathbf{k}_\perp)
 \end{gather}
 \end{subequations}
 the equations for $\tilde{\beta}$ and $\tilde{\beta}^i$ are:
@@ -813,7 +816,7 @@ where $k\equiv |\mathbf{k}_\perp| = \sqrt{(k^2)^2+(k^3)^2}$ is the Euclidean nor
 
 %In order to simplify the expressions, $\omega$ is defined as $\omega \equiv |\mathbf{k}_\perp|  \equiv \sqrt{(k^2)^2+(k^3)^2}$.
 
-Once the change of variable $z= k \tau$ is made, Eq. (\ref{eq:bessel_beta}) is a Bessel differential equation of degree 1 for the function $\tau \tilde{\beta}$. It admits as solutions linear combinations of the Bessel functions of order 1 of the first and second kind, $J_1(k \tau)$ and $Y_1(k \tau)$. Similarly, after the same change of variable, Eq. (\ref{eq:bessel_beta_i}) is a Bessel differential equation of degree 0 for the function $\tilde{\beta}^i$, which admits as solutions linear combinations of the Bessel functions of order 0 of the first and second kind, $J_0(k \tau)$ and $Y_0(k \tau)$. \cite{arfken2005mathematical} As the Bessel functions of the second kind, $Y_n$, are singular at the origin for integer $n$, they are taken as unphysical solutions and their coefficients are set to $0$. 
+Once the change of variable $z = k \tau$ is made, Eq. (\ref{eq:bessel_beta}) is a Bessel differential equation of degree 1 for the function $\tau \tilde{\beta}$. It admits as solutions linear combinations of the Bessel functions of order 1 of the first and second kind, $J_1(k \tau)$ and $Y_1(k \tau)$. Similarly, after the same change of variable, Eq. (\ref{eq:bessel_beta_i}) is a Bessel differential equation of degree 0 for the function $\tilde{\beta}^i$, which admits as solutions linear combinations of the Bessel functions of order 0 of the first and second kind, $J_0(k \tau)$ and $Y_0(k \tau)$. \cite{arfken2005mathematical} As the Bessel functions of the second kind, $Y_n$, are singular at the origin for integer $n$, they are taken as unphysical solutions and their coefficients are set to $0$. 
 
 The solution is, then,
 \begin{subequations}
@@ -824,7 +827,7 @@ The solution is, then,
 \end{subequations}
 where the factor of $2$ in Eq. (\ref{eq:beta_tilde}) was introduced in order to make the $\mathbf{k}_\perp$-dependent coefficient, $\tilde{\beta}_0$, match the value of $\tilde{\beta}$ at $\tau=0$, since $\lim_{z \to 0} J_1(z)/z=1/2$. \cite{arfken2005mathematical}
 
-In order to find the expressions for the fields at $\tau \to 0$ ($\tilde{\beta}_0$ and $\tilde{\beta}^i_0$), the next step would be to use the boundary conditions of Eqs. (\ref{eq:boundary_conditions}), which would require first bringing the pre-collision potentials, $\alpha^i_1$ and $\alpha^i_2$, to the Coulomb gauge. Solving the Yang-Mills equations with numerically computed $\tilde{\beta}_0$ and $\tilde{\beta}^i_0$ in this way has been found to approximate the resolution of the full Yang-Mills equations quite well, except for very soft modes (very low $|\mathbf{k}_\perp|$). \cite{Guerrero_Rodr_guez_2021,Blaizot:2010kh} However, no analytical expression for the necessary transformation matrix $V(\mathbf{x}_\perp)$ has been found.
+In order to find the expressions for the fields at $\tau \to 0$ ($\tilde{\beta}_0$ and $\tilde{\beta}^i_0$), the next step would be to use the boundary conditions of Eqs. (\ref{eq:boundary_conditions}), which would require first bringing the pre-collision potentials, $\alpha^i_1$ and $\alpha^i_2$, to the Coulomb gauge. Solving the Yang-Mills equations with numerically computed $\tilde{\beta}_0$ and $\tilde{\beta}^i_0$ in this way has been found to approximate the resolution of the full Yang-Mills equations quite well, except for very soft modes (very low $|\mathbf{k}_\perp|$). \cite{Guerrero_Rodr_guez_2021,Blaizot:2010kh} However, no analytical expression for the necessary transformation matrix $V(\mathbf{x}_\perp)$ into the Coulomb gauge has been found.
 %No analytical expression for the necessary transformation matrix $V(\mathbf{x}_\perp)$ has been found; however, solving the linearized equations using numerically-computed boundary conditions in the Coulomb gauge has been found to approximate the resolution of the full Yang-Mills equations quite well \cite{Guerrero_Rodr_guez_2021,Blaizot:2010kh}%\textcolor{purple}{(read paper, quantify similarity)}
 %, except for very soft modes (very low $|\mathbf{k}_\perp|$). %\textcolor{purple}{(quantify)}
 
@@ -851,9 +854,9 @@ Thus, the chain of expressions which allows writing the chromodynamic fields as 
 \begin{subequations} \label{eq:EB_from_initial_EB}
 \begin{align}
 \tilde{E}^\eta(\tau,\mathbf{k}_\perp) & = \tilde{E}^\eta_0 (\mathbf{k}_\perp) J_0 (k \tau) \\
-\tilde{E}^i(\tau,\mathbf{k}_\perp) & = -i \varepsilon^{ij} (k^j/k) \tilde{B}_0^\eta (\mathbf{k}_\perp) J_1 (k \tau) \\
+\tilde{E}^i(\tau,\mathbf{k}_\perp) & = \textcolor{purple}{+} i \varepsilon^{ij} (k^j/k) \tilde{B}_0^\eta (\mathbf{k}_\perp) J_1 (k \tau) \\
 \tilde{B}^\eta(\tau,\mathbf{k}_\perp) & = \tilde{B}^\eta_0 (\mathbf{k}_\perp) J_0 (k \tau) \\
-\tilde{B}^i(\tau,\mathbf{k}_\perp) & = \textcolor{red}{-}i \varepsilon^{ij} (k^j/k) \tilde{E}_0^\eta (\mathbf{k}_\perp) J_1 (k \tau)
+\tilde{B}^i(\tau,\mathbf{k}_\perp) & = \textcolor{purple}{+} i \varepsilon^{ij} (k^j/k) \tilde{E}_0^\eta (\mathbf{k}_\perp) J_1 (k \tau)
 \end{align}
 \end{subequations}
 

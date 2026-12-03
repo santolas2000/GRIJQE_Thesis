@@ -47,7 +47,7 @@ Taking the Fourier transforms of $E^\eta$ and $\beta$,
 
 Inserting Eq. (\ref{eq:beta_tilde}),
 \begin{equation}
-	\tilde{E}^\eta = -2 \tilde{\beta}_0  \left(\frac{2J_1(\omega \tau)}{\omega \tau} + \tau \partial_\tau \left(\frac{J_1(\omega \tau)}{\omega \tau}   \right) \right) = -2 \tilde{\beta}_0 J_0(\omega \tau)
+	\tilde{E}^\eta = -2 \tilde{\beta}_0  \left(\frac{2J_1(k \tau)}{k \tau} + \tau \partial_\tau \left(\frac{J_1(k \tau)}{k \tau}   \right) \right) = -2 \tilde{\beta}_0 J_0(k \tau)
 \end{equation}
 where the Bessel functions' recurrence relations were used in the last step.
 
@@ -94,7 +94,7 @@ Thus, taking the Fourier transforms of $B^\eta$ and $\beta^i$:
 
 Taking the limit $\tau \to 0^+$ and inserting Eq. (\ref{eq:beta^i_tilde}),
 \begin{equation}
-	B^\eta_0 \equiv \lim_{\tau \to 0^+} B^\eta =  - i \varepsilon^{ij} k^i \tilde{\beta}^j_0 \lim_{\tau \to 0^+} J_0(\omega \tau) = - i \varepsilon^{ij} k^i \tilde{\beta}^j_0
+	\tilde{B}^\eta_0 \equiv \lim_{\tau \to 0^+} \tilde{B}^\eta =  - i \varepsilon^{ij} k^i \tilde{\beta}^j_0 \lim_{\tau \to 0^+} J_0(\omega \tau) = - i \varepsilon^{ij} k^i \tilde{\beta}^j_0
 \end{equation}
 
 Which may be inverted as:
@@ -113,7 +113,12 @@ where, in the last step, the Coulomb gauge condition, Eq. (\ref{eq:app_coulomb_g
 \section{Equations (\ref{eq:EB_from_precollision})}
 \label{ap:EB_from_precollision}
 
-In truth, the calculation of $E^\eta_0$ of Eq. (\ref{eq:E_from_precollision}) requires more than simply inserting the boundary condition for $\alpha$ (Eq. (\ref{eq:boundary_alpha})) into the expression for $E^\eta$, $-2\alpha - \tau \partial_\tau \alpha$ (Eq. (\ref{eq:E_eta_from_beta})), as it involves a derivative in $\tau$, so an expression for $\alpha$ as $\tau \to 0$ may not be used. However, treatments of the HIC glasma problem using power expansions in $\tau$ of the $\alpha$ and $\alpha^i$ fields \cite{Chen:2015wia} have shown that the expansion for $\alpha$ only has even terms, that is, the limit of $\partial_\tau \alpha$ as $\tau \to 0$ vanishes. So, $E^\eta_0 (\mathbf{x}_\perp) = -2 \alpha(\tau \to 0^+, \mathbf{x}_\perp) = -ig \delta^{ij} \left[ \alpha_1^i(\mathbf{x}_\perp), \alpha_2^j(\mathbf{x}_\perp) \right]$.
+In truth, the calculation of $E^\eta_0$ of Eq. (\ref{eq:E_from_precollision}) requires more than simply inserting the boundary condition for $\alpha$ (Eq. (\ref{eq:boundary_alpha})) into the expression for $E^\eta$, $-2\alpha - \tau \partial_\tau \alpha$ (Eq. (\ref{eq:E_eta_from_beta})), as it involves a derivative in $\tau$, so an expression for $\alpha$ as $\tau \to 0$ may not be used. However, treatments of the HIC glasma problem using power expansions in $\tau$ of the $\alpha$ and $\alpha^i$ fields \cite{Chen:2015wia} have shown that both expansions only have even terms, that is, $\partial_\tau \alpha \to 0$ as $\tau \to 0$. So, 
+\begin{equation}
+E^\eta_0 (\mathbf{x}_\perp) = -2 \alpha(\tau \to 0^+, \mathbf{x}_\perp) = -ig \delta^{ij} \left[ \alpha_1^i(\mathbf{x}_\perp), \alpha_2^j(\mathbf{x}_\perp) \right]
+\end{equation}
+
+For the transverse electric fields, $E^i = \partial_\tau \alpha^i $ and, similar to before, the limit of $\partial_\tau \alpha^i$ as $\tau \to 0$ is $0$. Thus, the initial transverse electric fields vanish.
 
 As for obtaining $B^\eta_0$ in Eq. (\ref{eq:B_from_precollision}), the boundary conditions for $\alpha^i$ (Eq. (\ref{eq:boundary_transverse})) may be directly inserted into the expression for $B^\eta$ (Eq. (\ref{eq:B_eta_from_beta}), for $\beta^i$), returning
 \begin{equation}
@@ -123,12 +128,19 @@ As for obtaining $B^\eta_0$ in Eq. (\ref{eq:B_from_precollision}), the boundary 
 	& - ig \varepsilon^{ij} [\alpha^i_1, \alpha^j_2]
 \end{split}
 \end{equation}
-The first and second lines (which equal $B^\eta$ in the first and second quadrants, respectively) are $0$ because $\alpha^i_1$ and $\alpha^i_2$ are pure gauge fields, and the field strength tensor of pure gauge fields is null. For the first line, taking $\alpha_1^i = (i/g) U^\dagger (\partial^i U) $:
+The first and second lines (which equal $-B^\eta$ in the first and second quadrants, respectively) are $0$ because $\alpha^i_1$ and $\alpha^i_2$ are pure gauge fields, and the field strength tensor of pure gauge fields is null. 
+%For the first line, taking $\alpha_1^i = (i/g) U^\dagger (\partial^i U) $:
+%\begin{equation}
+%\begin{split}
+%	 & -  \partial^2 \alpha^3_1 + \partial^3 \alpha^2_1 + ig [\alpha^2_1, \alpha^3_1] = \\
+%	& = -\frac{i}{g} \left( (\partial^2 U^\dagger) \partial^3 U + U^\dagger \partial^2 \partial^3 U - (\partial^3 U^\dagger)\partial^2 U - U^\dagger \partial^2 \partial^3 U - U^\dagger (\partial^2 U) U^\dagger \partial^3 U +  U^\dagger (\partial^3 U) U^\dagger \partial^2 U \right) \\
+%	& = 0
+%	\end{split}
+%\end{equation}
+%using $\partial^i (U^\dagger U) = 0 \Leftrightarrow (\partial^i U^\dagger) U = - U^\dagger (\partial^i U)$.
+
+Finally, for the transverse magnetic fields, 
 \begin{equation}
-\begin{split}
-	 & -  \partial^2 \alpha^3_1 + \partial^3 \alpha^2_1 + ig [\alpha^2_1, \alpha^3_1] = \\
-	& = -\frac{i}{g} \left( (\partial^2 U^\dagger) \partial^3 U + U^\dagger \partial^2 \partial^3 U - (\partial^3 U^\dagger)\partial^2 U - U^\dagger \partial^2 \partial^3 U - U^\dagger (\partial^2 U) U^\dagger \partial^3 U +  U^\dagger (\partial^3 U) U^\dagger \partial^2 U \right) \\
-	& = 
-	\end{split}
+B^i = \frac{\cancel{\partial_\eta \alpha^i}}{\tau} + \tau \partial_i \alpha + ig \tau[\alpha,\alpha^i] \xrightarrow[\tau \to 0]{} 0
 \end{equation}
-using $\partial^i (U^\dagger U) = 0 \Leftrightarrow (\partial^i U^\dagger) U = - U^\dagger (\partial^i U)$.
+As such, all transverse electric and magnetic fields vanish as $\tau \to 0$.
